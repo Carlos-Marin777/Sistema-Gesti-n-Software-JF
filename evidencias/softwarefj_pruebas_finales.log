@@ -1,0 +1,11 @@
+2026-11-22 17:27:22 | INFO    | Cliente registrado: 1065617478 - Carlos Marin
+2026-11-22 17:28:11 | ERROR   | El cliente con Identificacion 1065617478 ya está registrado.
+2026-11-22 17:29:36 | ERROR   | El teléfono '321658' no es válido.
+2026-11-22 17:30:48 | INFO    | Servicio registrado (ServicioSala): SERV01 - Reservas de sala
+2026-11-22 17:31:24 | ERROR   | No es posible registrar más servicios del tipo Sala. Solo puede haber un servicio por tipo de servicio.
+2026-11-22 17:31:57 | INFO    | Recurso registrado (Sala): SALA01 - Sala VIP
+2026-11-22 17:32:59 | INFO    | Reserva confirmada: RES01 | Cliente: Carlos Marin | Servicio: Reservas de sala
+2026-11-22 17:32:59 | INFO    | Reserva creada: RES01 | Cliente: 1065617478 | Servicio: SERV01 | Recurso: SALA01
+2026-11-22 17:34:33 | ERROR   | La hora de inicio tiene un formato inválido. Debe ser HH:MM.
+2026-11-22 17:35:48 | INFO    | Reserva finalizada: RES01 | 
+2026-11-22 17:36:58 | ERROR   | No se puede cancelar una reserva finalizada.
